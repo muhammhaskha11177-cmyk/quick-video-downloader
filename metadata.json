@@ -1,0 +1,6 @@
+{
+  "name": "Quick Video Downloader",
+  "description": "Save high-quality videos from TikTok, Facebook, YouTube, Instagram, and Snapchat in seconds. Paste any public link to view available formats and download directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

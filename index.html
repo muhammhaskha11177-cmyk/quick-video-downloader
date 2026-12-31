@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Video Downloader – Free, Fast &amp; Easy Online Video Downloader</title>
+    <meta
+      name="description"
+      content="Download videos quickly and easily with Quick Video Downloader. Enjoy a simple, fast, and user-friendly online video downloader. Save supported videos in high quality and access them anytime."
+    />
+    <meta
+      property="og:title"
+      content="Quick Video Downloader – Free, Fast &amp; Easy Online Video Downloader"
+    />
+    <meta
+      property="og:description"
+      content="Download videos quickly and easily with Quick Video Downloader. Save supported videos from TikTok, Facebook, YouTube, Instagram, and Snapchat."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600&family=Source+Code+Pro:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('qvd-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-amber-orange selection:text-smokey-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
